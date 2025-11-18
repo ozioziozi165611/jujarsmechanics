@@ -66,7 +66,7 @@ export default function BookingForm() {
 
   if (isSubmitted) {
     return (
-      <section id="booking" className="py-16 sm:py-24" data-testid="section-booking-success">
+      <section id="booking" className="py-16 sm:py-24 scroll-mt-16" data-testid="section-booking-success">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <Card className="text-center">
             <CardHeader className="gap-4">
@@ -96,7 +96,7 @@ export default function BookingForm() {
   }
 
   return (
-    <section id="booking" className="py-16 sm:py-24" data-testid="section-booking">
+    <section id="booking" className="py-16 sm:py-24 scroll-mt-16" data-testid="section-booking">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4" data-testid="text-booking-heading">

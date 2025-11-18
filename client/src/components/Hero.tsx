@@ -11,7 +11,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-[70vh] flex items-center pt-16" data-testid="section-hero">
+    <section className="relative min-h-[70vh] flex items-center scroll-mt-16" data-testid="section-hero">
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{

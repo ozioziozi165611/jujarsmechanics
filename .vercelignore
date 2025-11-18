@@ -1,0 +1,12 @@
+server
+node_modules
+.git
+.replit
+.config
+replit.nix
+*.log
+.env
+.env.local
+dist/index.js
+design_guidelines.md
+DEPLOY.md
